@@ -1,5 +1,4 @@
 const SEED = [
-[
   {
     "id": "p1",
     "title": "Rewrite it Like a real person",
