@@ -19,7 +19,9 @@ catch {
 
 }
 
-let selected = library[0]?.id || null, search = '', favoritesOnly = false, collapsed = new Set(), values = {}, direct = false, directText = '', status = '';
+let selected = library[0]?.id || null, search = '', favoritesOnly = false, collapsed = new Set(
+    library.map(p => p.category || 'Uncategorized')
+), values = {}, direct = false, directText = '', status = '';
 
 const $ = id => document.getElementById(id);
 
